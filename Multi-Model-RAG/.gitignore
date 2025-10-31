@@ -1,0 +1,6 @@
+.env
+/External libraries
+data/sample
+table_extraction.ipynb
+company_overview_*
+data
